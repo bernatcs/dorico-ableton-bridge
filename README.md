@@ -40,7 +40,7 @@ Dorico-Ableton Bridge se compila en tu propio Mac. Hacen falta tres programas gr
 
 ### Paso 2 · Descarga Dorico-Ableton Bridge
 
-En la página de GitHub del proyecto, pulsa el botón verde **Code → Download ZIP**. Descomprímelo, cambia el nombre de la carpeta a `dorico-ableton-bridge` si se llama distinto (por ejemplo `dorico-ableton-bridge-main`) y muévela a **Documentos**.
+En la página del proyecto, [github.com/bernatcs/dorico-ableton-bridge](https://github.com/bernatcs/dorico-ableton-bridge), pulsa el botón verde **Code → Download ZIP**. Descomprímelo, cambia el nombre de la carpeta a `dorico-ableton-bridge` si se llama distinto (por ejemplo `dorico-ableton-bridge-main`) y muévela a **Documentos**.
 
 Después, en la Terminal, entra en la carpeta:
 
@@ -229,7 +229,7 @@ Dorico-Ableton Bridge is built on your own Mac. You need three free programs.
 
 ### Step 2 · Download Dorico-Ableton Bridge
 
-On the project's GitHub page, click the green **Code → Download ZIP** button. Unzip it, rename the folder to `dorico-ableton-bridge` if it's called something else (for example `dorico-ableton-bridge-main`), and move it to **Documents**.
+On the project page, [github.com/bernatcs/dorico-ableton-bridge](https://github.com/bernatcs/dorico-ableton-bridge), click the green **Code → Download ZIP** button. Unzip it, rename the folder to `dorico-ableton-bridge` if it's called something else (for example `dorico-ableton-bridge-main`), and move it to **Documents**.
 
 Then, in the Terminal, go into the folder:
 
