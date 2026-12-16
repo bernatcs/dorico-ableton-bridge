@@ -75,7 +75,7 @@ No muevas después la carpeta `dorico-ableton-bridge`: Live la busca en este sit
 1. Si Dorico estaba abierto, ciérralo y vuelve a abrirlo, para que encuentre el plugin nuevo.
 2. Abre tu proyecto y ve al modo **Play** (Reproducir).
 3. En el panel de la izquierda, **VST and MIDI**, pulsa **+** para añadir un instrumento VST y elige **Dorico-Ableton Bridge**. Está en la carpeta del fabricante «dorico-ableton-bridge».
-4. En el **Track Inspector**, asócialo a un instrumento del proyecto. El plugin no suena: solo envía el reloj.
+4. Añade al proyecto un instrumento solo para esto, en el que no escribirás ninguna nota. En el **Track Inspector**, asócialo a **Dorico-Ableton Bridge**. Después ocúltalo para que no aparezca en la partitura. El plugin no suena: solo envía el reloj.
 5. Guarda el proyecto. El plugin queda guardado en él y no hay que volver a añadirlo.
 
 ### Paso 6 · Prepara Ableton Live
@@ -264,7 +264,7 @@ Don't move the `dorico-ableton-bridge` folder afterwards: Live looks for it ther
 1. If Dorico was open, quit and reopen it so it finds the new plugin.
 2. Open your project and go to **Play** mode.
 3. In the **VST and MIDI** panel on the left, click **+** to add a VST instrument and choose **Dorico-Ableton Bridge**. It's in the "dorico-ableton-bridge" vendor folder.
-4. In the **Track Inspector**, assign it to one of the project's instruments. The plugin makes no sound: it only sends the clock.
+4. Add an instrument to the project just for this, one you'll never write notes in. In the **Track Inspector**, assign it to **Dorico-Ableton Bridge**. Then hide it so it doesn't show in the score. The plugin makes no sound: it only sends the clock.
 5. Save the project. The plugin is saved with it, so you don't have to add it again.
 
 ### Step 6 · Set up Ableton Live
